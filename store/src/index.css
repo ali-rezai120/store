@@ -1,0 +1,216 @@
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  --color-primary: #584a99;
+  --color-secondary: #efe8f6;
+  --color-light: #f7f7f7;
+  --color-error: #f75e4b;
+}
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  max-width: 1400px;
+  margin: auto;
+}
+
+.container {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 80px;
+}
+
+h1 {
+  color: var(--color-primary);
+  padding: 30px 0;
+}
+
+.container .store {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  margin-right: 40px;
+}
+
+.container .store .card {
+  width: 320px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+  border-radius: 30px;
+  padding: 10px;
+  margin-bottom: 40px;
+}
+
+.container .store .card img {
+  width: 300px;
+  border-radius: 25px;
+}
+
+.container .store .card .card-info {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background-color: var(--color-secondary);
+  width: 100%;
+  border-radius: 25px;
+  height: 120px;
+  padding: 25px;
+  margin-top: 30px;
+}
+
+.container .store .card .card-info h3 {
+  color: var(--color-primary);
+  font-size: 1.3rem;
+}
+
+.container .store .card .card-info .prices {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.container .store .card .card-info .prices span {
+  font-size: 1.1rem;
+  color: gray;
+}
+
+.container .store .card .card-info .prices button {
+  background-color: #fff;
+  border: none;
+  width: 40px;
+  height: 40px;
+  line-height: 40px;
+  border-radius: 50%;
+  font-size: 2rem;
+  color: var(--color-primary);
+  cursor: pointer;
+  box-shadow: rgba(149, 157, 165, 0.2) 0 10px 20px;
+  transition: all 0.2s ease-in;
+}
+
+.container .store .card .card-info .prices button:hover {
+  background-color: var(--color-primary);
+  color: #fff;
+  border-radius: 40%;
+}
+
+.card {
+  width: 800px;
+}
+
+.cart h3 {
+  background-color: var(--color-primary);
+  color: #fff;
+  padding: 20px;
+  text-align: center;
+  font-size: 1.5rem;
+  border-radius: 25px;
+  margin-bottom: 30px;
+}
+
+.card-list {
+  width: 330px;
+}
+
+.card-list h5 {
+  color: var(--color-error);
+  border: 2px solid var(--color-error);
+  padding: 40px 0;
+  text-align: center;
+  border-radius: 25px;
+  font-size: 1.3rem;
+  margin-bottom: 30px;
+}
+
+.card-list .cart-p {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border: 2px solid var(--color-light);
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 25px;
+}
+
+.card-list img {
+  width: 60px;
+  border-radius: 50%;
+}
+
+.info {
+  text-align: center;
+}
+
+.info h4 {
+  color: var(--color-primary);
+  margin-bottom: 10px;
+  font-size: 1.2rem;
+}
+
+.control div {
+  width: 90px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.control div button {
+  background: var(--color-secondary);
+  border: none;
+  width: 30px;
+  height: 30px;
+  line-height: 30px;
+  border-radius: 50%;
+  font-size: 1.4rem;
+  cursor: pointer;
+  transition: all 0.2s ease-in;
+}
+
+.control div button:hover {
+  background-color: var(--color-primary);
+  color: #fff;
+  border-radius: 40%;
+}
+
+.control > button {
+  background-color: #fff;
+  border: 1px solid var(--color-error);
+  width: 100%;
+  padding: 5px;
+  border-radius: 10px;
+  color: var(--color-error);
+  cursor: pointer;
+  transition: all 0.2s ease-in;
+}
+
+.control > button:hover {
+  background-color: var(--color-error);
+  color: #fff;
+  border-radius: 20px;
+}
+
+.total-price {
+  border: 2px solid var(--color-secondary);
+  padding: 20px;
+  border-radius: 20px;
+  color: gray;
+}
+
+.total-price span {
+  color: var(--color-primary);
+}
